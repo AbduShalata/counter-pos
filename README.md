@@ -78,11 +78,11 @@ counter-pos/
 
 | POS Checkout & Cart | Printable Receipt Modal |
 | :---: | :---: |
-| ![POS Checkout Screen](docs/screenshots/pos-checkout.png) | ![Printable Receipt Modal](docs/screenshots/receipt-modal.png) |
+| ![POS Checkout Screen](docs/screenshots/POS.png) | ![Printable Receipt Modal](docs/screenshots/Items.png) |
 
 | Inventory Management | Sales History & KPIs |
 | :---: | :---: |
-| ![Inventory Management Screen](docs/screenshots/inventory-management.png) | ![Sales History Screen](docs/screenshots/sales-history.png) |
+| ![Inventory Management Screen](docs/screenshots/2.png) |
 
 ---
 
