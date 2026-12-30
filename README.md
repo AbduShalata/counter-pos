@@ -76,13 +76,13 @@ counter-pos/
 
 > Add screenshots of your local instance to `docs/screenshots/` and link them below before publishing.
 
-| POS Checkout & Cart | Printable Receipt Modal |
+| POS Checkout & Cart | 
 | :---: | :---: |
-| ![POS Checkout Screen](docs/screenshots/POS.png) | ![Printable Receipt Modal](docs/screenshots/Items.png) |
+| ![POS Checkout Screen](docs/screenshots/POS.png) |
 
 | Inventory Management | Sales History & KPIs |
 | :---: | :---: |
-| ![Inventory Management Screen](docs/screenshots/2.png) |
+| ![Inventory Management Screen](docs/screenshots/Items.png) |![Inventory Management Screen](docs/screenshots/2.png)
 
 ---
 
