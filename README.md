@@ -74,8 +74,6 @@ counter-pos/
 
 ## Screenshots
 
-> Add screenshots of your local instance to `docs/screenshots/` and link them below before publishing.
-
 | POS Checkout & Cart | 
 | :---: | 
 | ![POS Checkout Screen](docs/screenshots/POS.png) |
